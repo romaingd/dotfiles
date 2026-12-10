@@ -6,8 +6,6 @@
   "chat.disableAIFeatures": true,
   "telemetry.telemetryLevel": "off",
   "redhat.telemetry.enabled": false,
-  // Manual updates = no surprise changes; you still get "update available" notices.
-  "extensions.autoUpdate": "off",
 
   // ============================================================
   // 2. APPEARANCE / WORKBENCH
@@ -30,7 +28,7 @@
   "editor.cursorSmoothCaretAnimation": "off",
   "editor.smoothScrolling": false,
   "workbench.list.smoothScrolling": false,
-  "editor.inlayHints.enabled": "on", // replaces python.analysis.inlayHints.functionReturnTypes
+  "editor.inlayHints.enabled": "offUnlessPressed", // replaces python.analysis.inlayHints.functionReturnTypes
 
   // ============================================================
   // 4. FILES / SEARCH / WATCHERS
@@ -82,7 +80,7 @@
   // autofetch = periodic network + wakeups; fine, but first thing to turn off on battery.
   "git.autofetch": true,
   "git.confirmSync": false,
-  "git.blame.editorDecoration.enabled": false,
+  "git.blame.editorDecoration.enabled": true,
   "git.blame.statusBarItem.enabled": true,
 
   // ============================================================
@@ -121,4 +119,12 @@
   // 11. EXTENSION SETTINGS
   // ============================================================
   "rewrap.wrappingColumn": 100,
+  "githubPullRequests.quickDiff": true,
+  "githubPullRequests.showPullRequestNumberInTree": true,
+  "workbench.editorAssociations": {
+    "*.md": "vscode.markdown.editor"
+  },
+  "editor.acceptSuggestionOnEnter": "off",
+  "gitlens.graph.details.location": "auto",
+  "diffEditor.hideUnchangedRegions.enabled": true,
 }

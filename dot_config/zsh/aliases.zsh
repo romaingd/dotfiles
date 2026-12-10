@@ -10,6 +10,7 @@ alias gswc='git switch --create'
 alias grs='git restore'
 alias gl='git pull'
 alias gp='git push'
+alias gpsup='git push --set-upstream origin $(git_current_branch)'
 alias glol="git log --graph --pretty='%Cred%h%Creset -%C(auto)%d%Creset %s %Cgreen(%ar) %C(bold blue)<%an>%Creset'"
 alias glg='glol -10'
 alias gst='git status'

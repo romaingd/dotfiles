@@ -231,5 +231,15 @@
     "key": "ctrl+shift+enter",
     "command": "-lean4.toggleInfoview",
     "when": "lean4.isLeanFeatureSetActive"
+  },
+  {
+    "key": "ctrl+b",
+    "command": "workbench.action.toggleSidebarVisibility",
+    "when": "!layoutMode || !terminalFocus"
+  },
+  {
+    "key": "ctrl+b",
+    "command": "-workbench.action.toggleSidebarVisibility",
+    "when": "!layoutMode"
   }
 ]

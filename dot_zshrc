@@ -49,6 +49,7 @@ fi
 (( $+commands[direnv] ))  && eval "$(direnv hook zsh)"
 
 # ── aliases ──────────────────────────────────────────────────────────────
+[[ -r $XDG_CONFIG_HOME/zsh/git.zsh ]] && source "$XDG_CONFIG_HOME/zsh/git.zsh"
 [[ -r $XDG_CONFIG_HOME/zsh/aliases.zsh ]] && source "$XDG_CONFIG_HOME/zsh/aliases.zsh"
 
 # ── plugins (cloned by chezmoi, see .chezmoiexternal.toml). Order matters:
